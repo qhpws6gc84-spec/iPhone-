@@ -1,0 +1,8 @@
+
+{
+  "name": "iOS ScrollStitch - 滚动截屏助手",
+  "description": "一个专为iPhone设计的滚动截屏拼接工具。通过智能AI识别或手动微调，将多张截图完美无缝拼接成一张长图。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
